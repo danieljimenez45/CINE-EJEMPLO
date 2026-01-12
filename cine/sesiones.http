@@ -1,0 +1,47 @@
+### getAll - Obtener todas las sesiones
+GET http://localhost:3000/api/v1/sesiones?page=0&size=10
+
+### getById - Obtener sesión por ID
+GET http://localhost:3000/api/v1/sesiones/1
+
+### getByPelicula - Obtener sesiones por película
+GET http://localhost:3000/api/v1/sesiones?peliculaId=1
+
+### create - Crear sesión
+POST http://localhost:3000/api/v1/sesiones
+Content-Type: application/json
+
+{
+  "fecha": "2024-12-20",
+  "hora": "20:00:00",
+  "peliculaId": 1
+}
+
+### create - Crear segunda sesión
+POST http://localhost:3000/api/v1/sesiones
+Content-Type: application/json
+
+{
+  "fecha": "2024-12-20",
+  "hora": "22:30:00",
+  "peliculaId": 1
+}
+
+### update - Actualizar sesión
+PUT http://localhost:3000/api/v1/sesiones/1
+Content-Type: application/json
+
+{
+  "fecha": "2024-12-21",
+  "hora": "21:00:00",
+  "peliculaId": 1
+}
+
+### asignarUsuario - Asignar usuario a sesión
+POST http://localhost:3000/api/v1/sesiones/1/usuarios/1
+
+### asignarUsuario - Asignar otro usuario a sesión
+POST http://localhost:3000/api/v1/sesiones/1/usuarios/2
+
+### delete - Eliminar sesión
+DELETE http://localhost:3000/api/v1/sesiones/10

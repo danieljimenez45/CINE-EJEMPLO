@@ -1,0 +1,30 @@
+### getAll - Obtener todas las entradas
+GET http://localhost:3000/api/v1/entradas?page=0&size=10
+
+### getById - Obtener entrada por ID
+GET http://localhost:3000/api/v1/entradas/1
+
+### getByCompra - Obtener entradas por compra
+GET http://localhost:3000/api/v1/entradas?compraId=1
+
+### create - Crear entrada (genera factura automáticamente)
+POST http://localhost:3000/api/v1/entradas
+Content-Type: application/json
+
+{
+  "fecha": "2024-12-20",
+  "precio": 12.50,
+  "metodoPago": "TARJETA",
+  "compraId": 1
+}
+
+### create - Crear segunda entrada
+POST http://localhost:3000/api/v1/entradas
+Content-Type: application/json
+
+{
+  "fecha": "2024-12-20",
+  "precio": 12.50,
+  "metodoPago": "EFECTIVO",
+  "compraId": 1
+}

@@ -1,0 +1,21 @@
+### getAll - Obtener todas las compras de un usuario
+GET http://localhost:3000/api/v1/compras?usuarioId=1
+
+### getById - Obtener compra por ID
+GET http://localhost:3000/api/v1/compras/1
+
+### create - Crear compra
+POST http://localhost:3000/api/v1/compras
+Content-Type: application/json
+
+{
+  "usuarioId": 1
+}
+
+### create - Crear segunda compra
+POST http://localhost:3000/api/v1/compras
+Content-Type: application/json
+
+{
+  "usuarioId": 2
+}

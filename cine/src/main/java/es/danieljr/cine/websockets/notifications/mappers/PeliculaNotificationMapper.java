@@ -1,0 +1,25 @@
+package es.danieljr.cine.websockets.notifications.mappers;
+
+import es.danieljr.cine.peliculas.models.Pelicula;
+import es.danieljr.cine.websockets.notifications.dto.PeliculaNotificationResponse;
+import org.springframework.stereotype.Component;
+
+@Component
+public class PeliculaNotificationMapper {
+    public PeliculaNotificationResponse toPeliculaNotificationDto(Pelicula pelicula) {
+        return new PeliculaNotificationResponse(
+                pelicula.getIdPelicula(),
+                pelicula.getTitulo(),
+                pelicula.getGenero(),
+                pelicula.getDuracion(),
+                pelicula.getSinopsis(),
+                pelicula.getActoresPrincipales(),
+                pelicula.getActoresSecundarios(),
+                pelicula.getDirector(),
+                pelicula.getCreatedAt() != null ? pelicula.getCreatedAt().toString() : null,
+                pelicula.getUpdatedAt() != null ? pelicula.getUpdatedAt().toString() : null
+        );
+    }
+}
+
+

@@ -1,0 +1,47 @@
+### getAll - Obtener todos los usuarios
+GET http://localhost:3000/api/v1/usuarios?page=0&size=10
+
+### getById - Obtener usuario por ID
+GET http://localhost:3000/api/v1/usuarios/1
+
+### create - Crear usuario
+POST http://localhost:3000/api/v1/usuarios
+Content-Type: application/json
+
+{
+  "nombre": "Juan",
+  "apellido": "Pérez",
+  "fechaNacimiento": "1990-05-15",
+  "correo": "juan.perez@example.com",
+  "telefono": "123456789",
+  "contraseña": "password123"
+}
+
+### create - Crear segundo usuario
+POST http://localhost:3000/api/v1/usuarios
+Content-Type: application/json
+
+{
+  "nombre": "María",
+  "apellido": "González",
+  "fechaNacimiento": "1995-03-20",
+  "correo": "maria.gonzalez@example.com",
+  "telefono": "555123456",
+  "contraseña": "mypassword123"
+}
+
+### update - Actualizar usuario
+PUT http://localhost:3000/api/v1/usuarios/1
+Content-Type: application/json
+
+{
+  "nombre": "Juan Carlos",
+  "apellido": "Pérez García",
+  "fechaNacimiento": "1990-05-15",
+  "correo": "juan.perez@example.com",
+  "telefono": "987654321",
+  "contraseña": "nuevapassword123"
+}
+
+### delete - Eliminar usuario
+DELETE http://localhost:3000/api/v1/usuarios/3

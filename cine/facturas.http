@@ -1,0 +1,8 @@
+### getById - Obtener factura por ID
+GET http://localhost:3000/api/v1/facturas/1
+
+### getById - Obtener segunda factura
+GET http://localhost:3000/api/v1/facturas/2
+
+### getById - Obtener tercera factura
+GET http://localhost:3000/api/v1/facturas/3
